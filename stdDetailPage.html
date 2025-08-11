@@ -1,0 +1,100 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Student Details</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="stdDetailPg.css">
+    <script defer src="stdDtPg.js"></script>
+</head>
+<body>
+    <section>
+        <h2>Student Management System</h2>
+        <div>
+            <label>District</label>
+            <select name="district" id="ddlDistrict"></select>
+            <label>Course</label>
+            <select name="course" id="ddlCourse"></select>
+            <input type="button" class="filtBtn" id="filtBtn" value="Search" />
+        </div>
+        <table id="tbl_state">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Name</th>
+                    <th>Gender</th>
+                    <th>Mobile</th>
+                    <th>Date of Birth</th>
+                    <th>District</th>
+                    <th>Course</th>
+                    <th>Status</th>
+                    <th>Edit</th>
+                </tr>
+            </thead>
+            <tbody id="tblBody">
+                <tr>
+                    <td class="Std_id" id="std_id"></td>
+                    <td class="Std_name" id="std_name"></td>
+                    <td class="Std_gender" id="std_gender"></td>
+                    <td class="Std_mob" id="std_mob"></td>
+                    <td class="Std_dob" id="std_dob"></td>
+                    <td class="Std_did" id="std_did"></td>
+                    <td class="Std_cid" id="std_cid"></td>
+                    <td class="Std_status" id="std_status"></td>
+                    <td><button class="edit-btn">Edit</button></td>
+                </tr>
+            </tbody>
+        </table>
+        <p id="textBox"></p>
+    </section>
+
+    <div id="popupBox" class="popup-content">
+        <span id="closePopup" class="close-button">&times;</span>
+        <h2>Edit Student Details</h2>
+     
+        <div class="form-grid">
+            <div class="form-group">
+                <label>ID</label>
+                <input id="ed_std_id" type="text" disabled />
+            </div>
+            <div class="form-group">
+                <label>Name</label>
+                <input id="ed_std_name" type="text" />
+            </div>
+            <div class="form-group">
+                <label>Gender</label>
+                <select id="ed_std_gender" type="text" >
+                    <option value="0">Male</option>
+                    <option value="1">Female</option>
+                    <option value="2" >Other</option>
+                   </select>
+            </div>
+            <div class="form-group">
+                <label>Mobile</label>
+                <input id="ed_std_mob" type="tel" />
+            </div>
+            <div class="form-group">
+                <label>Date of Birth</label>
+                <input id="ed_std_dob" type="date" />
+            </div>
+            <div class="form-group">
+                <label>District</label>
+                <select name="district" id="ed_std_did" type="text"></select>
+            </div>
+            <div class="form-group">
+                <label>Course</label>
+                <select name="course" id="ed_std_cid" type="text"></select>
+            </div>
+            <div class="form-group">
+                <label>Status</label>
+                <input id="ed_std_status" type="text" />
+            </div>
+        </div>
+
+        <button class="submit-button save_btn">Save Changes</button>
+    </div>
+
+   
+</body>
+</html>

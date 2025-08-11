@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title></title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="Styles.css">
+    <script defer src="script.js"></script>
+</head>
+<body onload="onloadFunction()">
+    <section>
+        <div class="form-container mesmerizing-form" id="formData">
+            <h2 class="form-title">Student Registration</h2>
+          
+
+            <div class="form-grid">
+                <label>Fullname</label>
+                <input class="name" name="fullname" id="stdname" />
+
+                <label>Gender</label>
+                <select name="gender" id="stdgender">
+                    <option>Please Select</option>
+                    <option value="0">Male</option>
+                    <option value="1">Female</option>
+                    <option value="2">Transgender</option>
+                </select>
+
+                <label>Mobile</label>
+                <input type="number" name="mobile" id="stdmob" />
+
+                <label>Date of birth</label>
+                <input type="date" name="dob" id="stddob" />
+
+                <label>District</label>
+                <select name="district" id="ddlDistrict"></select>
+
+                <label>Course</label>
+                <select name="course" id="ddlCourse"></select>
+            </div>
+
+            <input type="button" onclick="saveData()" value="Submit" class="submit-button">
+            <a href="/stdDetailPage.html" class="detail-link">Login</a>
+        </div>
+    </section>
+</body>
+</html>
